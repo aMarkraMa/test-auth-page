@@ -76,7 +76,7 @@ export const PasswordInput = forwardRef<HTMLInputElement, PasswordInputProps>(
               <Button
                 type="button"
                 variant="ghostMonochrome"
-                className="invisible size-6 items-center justify-center rounded-sm p-0 group-has-[input:not(:placeholder-shown)]/password:visible focus-visible:outline focus-visible:outline-white/60"
+                className="size-6 items-center justify-center rounded-sm p-0 focus-visible:outline focus-visible:outline-white/60"
                 aria-label={isVisible ? visibilityLabels.hide : visibilityLabels.show}
                 aria-pressed={isVisible}
                 aria-controls={inputId}

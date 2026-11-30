@@ -42,5 +42,8 @@ next-env.d.ts
 
 /src/generated/prisma
 
+# intlayer
+.intlayer
+
 # keep the example env file in git
 !.env.example

@@ -19,8 +19,8 @@ const buttonVariants = cva(
         ghostMonochrome: "text-white/60 hover:text-white",
         ghostLight: "text-primary hover:text-white",
         ghostMedium: "text-[#C1B9EA] hover:text-white",
-        ghostDark: "text-primary-200 hover:text-white",
-        primary: "bg-primary-400",
+        ghostDark: "text-primary-200 hover:text-primary-100",
+        primary: "rounded-s bg-primary-400 text-white/90 hover:bg-primary-300",
         danger:
           "rounded-sm bg-danger-100 px-4 py-3 font-normal text-danger transition-none hover:bg-danger-500 hover:text-white",
       },

@@ -123,9 +123,9 @@
 }
 
 :root {
-  --glass-background: rgb(0 0 0 / 30%);
-  /* base colour of the page: anything opaque laid over it matches */
-  --app-background: #272149;
+  --glass-background: #ffffff08;
+  /* Figma auth pages: Page d'inscription / Forgot_Password */
+  --app-background: #1c1835;
 }
 
 @utility glassmorphism {
