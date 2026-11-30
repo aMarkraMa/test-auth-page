@@ -4,7 +4,8 @@
   "private": true,
   "scripts": {
     "dev": "next dev",
-    "build": "next build",
+    "build": "prisma generate && next build",
+    "postinstall": "prisma generate",
     "start": "next start",
     "lint": "eslint",
     "db:up": "docker compose up -d",
@@ -26,6 +27,7 @@
     "lucide-react": "^1.75.0",
     "next": "16.4.6",
     "next-intlayer": "^9.9.3",
+    "prisma": "7.10.1",
     "react": "19.3.0",
     "react-dom": "19.3.0",
     "react-hook-form": "^7.92.0",
@@ -39,7 +41,6 @@
     "@types/react-dom": "^19",
     "eslint": "^9",
     "eslint-config-next": "16.4.6",
-    "prisma": "7.10.1",
     "tailwindcss": "4.3.3",
     "typescript": "^5"
   },
