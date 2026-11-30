@@ -52,8 +52,18 @@ const withAccountMfaMethods = (plugin: ReturnType<typeof twoFactor>) =>
     },
   }) satisfies BetterAuthPlugin;
 
+const vercelOrigins = [
+  process.env.BETTER_AUTH_URL,
+  process.env.VERCEL_URL ? `https://${process.env.VERCEL_URL}` : undefined,
+  process.env.VERCEL_PROJECT_PRODUCTION_URL
+    ? `https://${process.env.VERCEL_PROJECT_PRODUCTION_URL}`
+    : undefined,
+].filter((origin): origin is string => Boolean(origin));
+
 export const auth = betterAuth({
   database: prismaAdapter(prisma, { provider: "postgresql" }),
+  // Allow all Vercel aliases (*.vercel.app) plus explicit BETTER_AUTH_URL.
+  trustedOrigins: [...new Set([...vercelOrigins, "https://test-auth-page-pi.vercel.app"])],
   emailAndPassword: {
     enabled: true,
     // No real email is sent: the reset link is stored and shown on /code.
